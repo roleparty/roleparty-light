@@ -1,0 +1,11 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  ci:
+    uses: roleparty/roleparty-ci/.github/workflows/esp.yml@main
+    with:
+      chip: esp32s3
